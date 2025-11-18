@@ -1,0 +1,24 @@
+# robots.txt for https://tailwind.component.ninthfeast.com
+# 创意 Tailwind CSS 组件库 - 第九宴 (ninth-feast)
+
+# 允许所有搜索引擎爬取
+User-agent: *
+Allow: /
+
+# 指定sitemap位置
+Sitemap: https://tailwind.component.ninthfeast.com/sitemap.xml
+
+# Google特定设置
+User-agent: Googlebot
+Allow: /
+
+# Bing特定设置
+User-agent: Bingbot
+Allow: /
+
+# 百度特定设置
+User-agent: Baiduspider
+Allow: /
+
+# 抓取延迟（秒）- 避免服务器压力
+Crawl-delay: 1

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Card Image Generator - 1200x675px</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .canvas-container {
+            display: inline-block;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+
+        /* Twitter图片画布 - 1200x675px */
+        #twitterCanvas {
+            width: 1200px;
+            height: 675px;
+            display: block;
+        }
+
+        .instructions {
+            margin-top: 30px;
+            color: white;
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .instructions h2 {
+            margin-top: 0;
+            color: #1DA1F2;
+        }
+
+        .instructions ol {
+            text-align: left;
+            line-height: 1.8;
+        }
+
+        .download-btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #1DA1F2 0%, #0d8bd9 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .download-btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="canvas-container">
+            <canvas id="twitterCanvas"></canvas>
+        </div>
+
+        <button class="download-btn" onclick="downloadImage()">下载图片 (twitter-image.jpg)</button>
+
+        <div class="instructions">
+            <h2>🐦 使用说明</h2>
+            <ol>
+                <li><strong>方式1 (推荐)</strong>: 点击上方"下载图片"按钮，直接下载为 twitter-image.jpg</li>
+                <li><strong>方式2</strong>: 右键点击上方图片 → "图片另存为" → 保存为 <code>twitter-image.jpg</code></li>
+                <li><strong>方式3</strong>: 使用截图工具截取上方画布区域（1200x675px）</li>
+                <li>将图片保存到项目根目录，替换原有的 twitter-image.jpg 文件</li>
+                <li>图片专为Twitter Card优化，展示项目核心特性</li>
+            </ol>
+            <p style="color: #a0a0a0; font-size: 14px; margin-top: 20px;">
+                尺寸: 1200x675px | 格式: JPG | 用途: Twitter Card, summary_large_image
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('twitterCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // 设置精确尺寸 (Twitter推荐比例16:9)
+        canvas.width = 1200;
+        canvas.height = 675;
+
+        function drawTwitterImage() {
+            // 深色渐变背景
+            const gradient = ctx.createLinearGradient(0, 0, 1200, 675);
+            gradient.addColorStop(0, '#0a0a1a');
+            gradient.addColorStop(0.5, '#1a1a2e');
+            gradient.addColorStop(1, '#0f172a');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 1200, 675);
+
+            // 装饰性圆形
+            const circle1 = ctx.createRadialGradient(150, 150, 0, 150, 150, 300);
+            circle1.addColorStop(0, 'rgba(102, 126, 234, 0.4)');
+            circle1.addColorStop(1, 'rgba(102, 126, 234, 0)');
+            ctx.fillStyle = circle1;
+            ctx.beginPath();
+            ctx.arc(150, 150, 300, 0, Math.PI * 2);
+            ctx.fill();
+
+            const circle2 = ctx.createRadialGradient(1050, 525, 0, 1050, 525, 280);
+            circle2.addColorStop(0, 'rgba(236, 72, 153, 0.3)');
+            circle2.addColorStop(1, 'rgba(236, 72, 153, 0)');
+            ctx.fillStyle = circle2;
+            ctx.beginPath();
+            ctx.arc(1050, 525, 280, 0, Math.PI * 2);
+            ctx.fill();
+
+            // 粒子装饰
+            ctx.fillStyle = 'rgba(167, 139, 250, 0.4)';
+            for (let i = 0; i < 60; i++) {
+                const x = Math.random() * 1200;
+                const y = Math.random() * 675;
+                const size = Math.random() * 4 + 1;
+                ctx.beginPath();
+                ctx.arc(x, y, size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // 连接线装饰
+            ctx.strokeStyle = 'rgba(102, 126, 234, 0.15)';
+            ctx.lineWidth = 2;
+            for (let i = 0; i < 5; i++) {
+                ctx.beginPath();
+                ctx.moveTo(Math.random() * 400, Math.random() * 300);
+                ctx.lineTo(Math.random() * 400 + 800, Math.random() * 300 + 300);
+                ctx.stroke();
+            }
+
+            // Logo区域 - 左上角
+            ctx.fillStyle = 'rgba(102, 126, 234, 0.2)';
+            ctx.beginPath();
+            ctx.roundRect(50, 50, 80, 80, 20);
+            ctx.fill();
+
+            ctx.font = 'bold 60px sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillStyle = '#667eea';
+            ctx.fillText('✨', 90, 110);
+
+            // 主标题
+            ctx.font = 'bold 82px -apple-system, sans-serif';
+            ctx.textAlign = 'center';
+            const titleGradient = ctx.createLinearGradient(400, 0, 800, 0);
+            titleGradient.addColorStop(0, '#667eea');
+            titleGradient.addColorStop(0.5, '#a855f7');
+            titleGradient.addColorStop(1, '#ec4899');
+            ctx.fillStyle = titleGradient;
+            ctx.fillText('Tailwind CSS', 600, 250);
+
+            // 副标题
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 68px -apple-system, sans-serif';
+            ctx.fillText('创意组件库', 600, 340);
+
+            // 亮点标签
+            ctx.font = 'bold 36px -apple-system, sans-serif';
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.9)';
+            ctx.fillText('30个超酷交互特效 · 零依赖 · 开箱即用', 600, 420);
+
+            // 特性卡片
+            const features = [
+                {icon: '💧', text: '液态动效', color: '#06b6d4'},
+                {icon: '✨', text: '粒子系统', color: '#8b5cf6'},
+                {icon: '🎨', text: 'Canvas艺术', color: '#ec4899'},
+                {icon: '🚀', text: '高性能', color: '#10b981'}
+            ];
+
+            const cardY = 480;
+            const cardSpacing = 280;
+            const startX = 100;
+
+            features.forEach((feature, i) => {
+                const x = startX + i * cardSpacing;
+
+                // 卡片背景
+                ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
+                ctx.beginPath();
+                ctx.roundRect(x, cardY, 240, 120, 16);
+                ctx.fill();
+
+                // 卡片边框
+                ctx.strokeStyle = feature.color;
+                ctx.lineWidth = 2;
+                ctx.stroke();
+
+                // Icon
+                ctx.font = 'bold 48px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText(feature.icon, x + 120, cardY + 60);
+
+                // Text
+                ctx.font = 'bold 24px -apple-system, sans-serif';
+                ctx.fillStyle = 'white';
+                ctx.fillText(feature.text, x + 120, cardY + 100);
+            });
+
+            // 底部信息
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.4)';
+            ctx.fillRect(0, 620, 1200, 55);
+
+            // 作者
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 22px -apple-system, sans-serif';
+            ctx.textAlign = 'left';
+            ctx.fillText('🎭 第九宴 (ninth-feast)', 50, 653);
+
+            // GitHub
+            ctx.fillStyle = '#a5b4fc';
+            ctx.font = '20px -apple-system, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText('github.com/di-ba-yan/tailwind-component-list', 600, 653);
+
+            // 网址
+            ctx.fillStyle = '#667eea';
+            ctx.font = 'bold 20px -apple-system, sans-serif';
+            ctx.textAlign = 'right';
+            ctx.fillText('tailwind.component.ninthfeast.com', 1150, 653);
+        }
+
+        // 绘制图片
+        drawTwitterImage();
+
+        // 下载功能
+        function downloadImage() {
+            canvas.toBlob(function(blob) {
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'twitter-image.jpg';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            }, 'image/jpeg', 0.95);
+        }
+
+        // 支持roundRect（兼容性）
+        if (!CanvasRenderingContext2D.prototype.roundRect) {
+            CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
+                if (w < 2 * r) r = w / 2;
+                if (h < 2 * r) r = h / 2;
+                this.beginPath();
+                this.moveTo(x + r, y);
+                this.arcTo(x + w, y, x + w, y + h, r);
+                this.arcTo(x + w, y + h, x, y + h, r);
+                this.arcTo(x, y + h, x, y, r);
+                this.arcTo(x, y, x + w, y, r);
+                this.closePath();
+                return this;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,2878 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>创意 Tailwind CSS 组件库 - 30个超酷交互特效 | 第九宴</title>
+    <meta name="description" content="第九宴打造的创意Tailwind CSS组件库，包含30个超酷的交互特效组件：液态按钮、粒子文字、神经网络、重力卡片、DNA螺旋、万花筒等。纯CSS+JS实现，零依赖，可直接复制使用。">
+    <meta name="keywords" content="Tailwind CSS, CSS组件, 交互特效, 粒子效果, Canvas动画, 前端组件, UI组件, 创意组件, 第九宴, ninth-feast, 液态按钮, 神经网络, 重力感应, 粒子文字, DNA螺旋, 万花筒效果">
+    <meta name="author" content="第九宴 (ninth-feast)">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tailwind.component.ninthfeast.com">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tailwind.component.ninthfeast.com">
+    <meta property="og:title" content="创意 Tailwind CSS 组件库 - 30个超酷交互特效">
+    <meta property="og:description" content="30个精心设计的创意组件：液态按钮、粒子文字、神经网络加载器、重力感应卡片、DNA螺旋时间轴、万花筒效果等。纯Tailwind CSS + JavaScript实现，零依赖，开箱即用。">
+    <meta property="og:image" content="https://tailwind.component.ninthfeast.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="第九宴创意组件库">
+    <meta property="og:locale" content="zh_CN">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tailwind.component.ninthfeast.com">
+    <meta name="twitter:title" content="创意 Tailwind CSS 组件库 - 30个超酷交互特效">
+    <meta name="twitter:description" content="30个精心设计的创意组件：液态按钮、粒子文字、神经网络、重力卡片等。纯Tailwind CSS实现，零依赖。">
+    <meta name="twitter:image" content="https://tailwind.component.ninthfeast.com/twitter-image.jpg">
+    <meta name="twitter:creator" content="@ninth_feast">
+
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="创意组件库">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "创意 Tailwind CSS 组件库",
+      "url": "https://tailwind.component.ninthfeast.com",
+      "description": "30个精心设计的创意Tailwind CSS组件，包含各种交互特效和视觉艺术效果",
+      "author": {
+        "@type": "Person",
+        "name": "第九宴",
+        "alternateName": "ninth-feast",
+        "url": "https://ninthfeast.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "第九宴",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://tailwind.component.ninthfeast.com/logo.png"
+        }
+      },
+      "inLanguage": "zh-CN",
+      "keywords": "Tailwind CSS, 组件库, 交互特效, 前端组件"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Tailwind CSS 创意组件列表",
+      "description": "30个创意交互组件合集",
+      "numberOfItems": 30,
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "液态形态按钮"},
+        {"@type": "ListItem", "position": 2, "name": "神经网络加载器"},
+        {"@type": "ListItem", "position": 3, "name": "重力感应卡片"},
+        {"@type": "ListItem", "position": 4, "name": "粒子文字生成器"},
+        {"@type": "ListItem", "position": 5, "name": "DNA螺旋时间轴"},
+        {"@type": "ListItem", "position": 6, "name": "声波可视化卡片"},
+        {"@type": "ListItem", "position": 7, "name": "磁力吸附菜单"},
+        {"@type": "ListItem", "position": 8, "name": "代码矩阵背景"},
+        {"@type": "ListItem", "position": 9, "name": "全息投影卡片"},
+        {"@type": "ListItem", "position": 10, "name": "量子纠缠按钮组"},
+        {"@type": "ListItem", "position": 11, "name": "液晶翻牌计数器"},
+        {"@type": "ListItem", "position": 12, "name": "星空连线图"},
+        {"@type": "ListItem", "position": 13, "name": "水墨扩散菜单"},
+        {"@type": "ListItem", "position": 14, "name": "时空扭曲输入框"},
+        {"@type": "ListItem", "position": 15, "name": "生物发光按钮"},
+        {"@type": "ListItem", "position": 16, "name": "螺旋画廊"},
+        {"@type": "ListItem", "position": 17, "name": "音频频谱可视化"},
+        {"@type": "ListItem", "position": 18, "name": "磁流体模拟"},
+        {"@type": "ListItem", "position": 19, "name": "光线追踪按钮"},
+        {"@type": "ListItem", "position": 20, "name": "万花筒效果"},
+        {"@type": "ListItem", "position": 21, "name": "涟漪加载器"},
+        {"@type": "ListItem", "position": 22, "name": "霓虹灯文字"},
+        {"@type": "ListItem", "position": 23, "name": "3D立方体菜单"},
+        {"@type": "ListItem", "position": 24, "name": "漩涡吸入效果"},
+        {"@type": "ListItem", "position": 25, "name": "极光背景"},
+        {"@type": "ListItem", "position": 26, "name": "烟雾扩散"},
+        {"@type": "ListItem", "position": 27, "name": "像素雨"},
+        {"@type": "ListItem", "position": 28, "name": "弹性按钮"},
+        {"@type": "ListItem", "position": 29, "name": "雷达扫描"},
+        {"@type": "ListItem", "position": 30, "name": "彩虹进度条"}
+      ]
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            min-height: 100vh;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        .component-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4rem 2rem;
+            position: relative;
+        }
+
+        .component-title {
+            position: absolute;
+            top: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* 平滑滚动 */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* 导航栏样式 */
+        .nav-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-group {
+            position: relative;
+        }
+
+        .nav-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: rgba(15, 15, 25, 0.98);
+            backdrop-filter: blur(20px);
+            border-radius: 12px;
+            padding: 1rem;
+            margin-top: 0.5rem;
+            min-width: 250px;
+            max-height: 70vh;
+            overflow-y: auto;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-group:hover .nav-dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .nav-dropdown::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .nav-dropdown::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 3px;
+        }
+
+        .nav-dropdown::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 3px;
+        }
+
+        .nav-dropdown::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .nav-dropdown a {
+            display: block;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .nav-dropdown a:hover {
+            background: rgba(102, 126, 234, 0.2);
+            color: #667eea;
+            transform: translateX(5px);
+        }
+
+        .nav-trigger {
+            cursor: pointer;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-trigger:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-badge {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 0.25rem 0.5rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* 液态按钮样式 */
+        .liquid-button {
+            position: relative;
+            padding: 1.5rem 3rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: white;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .liquid-button:hover {
+            transform: scale(1.05);
+        }
+
+        .liquid-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .liquid-button:hover::before {
+            opacity: 1;
+        }
+
+        .liquid-blob {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0) 70%);
+            pointer-events: none;
+            animation: blobFloat 3s infinite ease-in-out;
+        }
+
+        @keyframes blobFloat {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            33% {
+                transform: translate(10px, -10px) scale(1.1);
+            }
+            66% {
+                transform: translate(-10px, 10px) scale(0.9);
+            }
+        }
+
+        .liquid-droplet {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.4) 100%);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: dropletFall 1s ease-out forwards;
+        }
+
+        @keyframes dropletFall {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100px) scale(0.5);
+                opacity: 0;
+            }
+        }
+
+        .liquid-particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        @keyframes particleExplode {
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+            }
+        }
+
+        /* 神经网络加载器样式 */
+        .neural-loader {
+            position: relative;
+            width: 400px;
+            height: 400px;
+        }
+
+        .neural-canvas {
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+        }
+
+        .neural-node {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: radial-gradient(circle, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.8);
+            animation: nodePulse 2s infinite ease-in-out;
+        }
+
+        @keyframes nodePulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 20px rgba(102, 126, 234, 0.8);
+            }
+            50% {
+                transform: scale(1.3);
+                box-shadow: 0 0 30px rgba(102, 126, 234, 1);
+            }
+        }
+
+        /* 重力感应卡片样式 */
+        .gravity-card-wrapper {
+            perspective: 1000px;
+            width: 350px;
+            height: 450px;
+        }
+
+        .gravity-card {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.1s ease-out, box-shadow 0.1s ease-out;
+            border-radius: 20px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            overflow: hidden;
+        }
+
+        .gravity-card-content {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            z-index: 1;
+        }
+
+        .gravity-card-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            opacity: 0.1;
+            transition: transform 0.1s ease-out;
+        }
+
+        .gravity-card-shine {
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.3s ease-out, transform 0.1s ease-out;
+            pointer-events: none;
+        }
+
+        .gravity-card:hover .gravity-card-shine {
+            opacity: 1;
+        }
+
+        .gravity-layer {
+            position: absolute;
+            transition: transform 0.1s ease-out;
+        }
+
+        /* 粒子文字生成器样式 */
+        .particle-text-wrapper {
+            position: relative;
+            width: 600px;
+            height: 300px;
+        }
+
+        .particle-canvas {
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+        }
+
+        .particle-controls {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .particle-button {
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .particle-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(236, 72, 153, 0.4);
+        }
+
+        /* DNA 螺旋时间轴样式 */
+        .dna-container {
+            perspective: 1500px;
+            width: 600px;
+            height: 500px;
+            position: relative;
+        }
+
+        .dna-helix {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            animation: dnaRotate 20s linear infinite;
+        }
+
+        @keyframes dnaRotate {
+            from { transform: rotateY(0deg); }
+            to { transform: rotateY(360deg); }
+        }
+
+        .dna-pair {
+            position: absolute;
+            width: 100%;
+            height: 4px;
+            transform-style: preserve-3d;
+        }
+
+        .dna-node {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            box-shadow: 0 0 20px currentColor;
+        }
+
+        .dna-node.left {
+            left: 0;
+            background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+            color: #10b981;
+        }
+
+        .dna-node.right {
+            right: 0;
+            background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+            color: #3b82f6;
+        }
+
+        .dna-connector {
+            position: absolute;
+            left: 20px;
+            right: 20px;
+            height: 2px;
+            background: linear-gradient(90deg, rgba(16, 185, 129, 0.5), rgba(59, 130, 246, 0.5));
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .dna-label {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%) rotateY(-20deg);
+            background: rgba(0, 0, 0, 0.8);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            white-space: nowrap;
+            font-size: 0.875rem;
+            pointer-events: none;
+        }
+
+        /* 6. 声波可视化卡片 */
+        .sound-card {
+            width: 400px;
+            height: 250px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        /* 7. 磁力吸附菜单 */
+        .magnetic-menu { position: relative; width: 500px; height: 100px; }
+        .magnetic-item {
+            position: absolute;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #8b5cf6, #a78bfa);
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* 8. 代码矩阵背景 */
+        .matrix-container { width: 600px; height: 400px; position: relative; }
+        .matrix-canvas { width: 100%; height: 100%; background: #000; border-radius: 15px; }
+
+        /* 9. 全息投影卡片 */
+        .hologram-card {
+            width: 350px;
+            height: 450px;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(59, 130, 246, 0.1));
+            border: 2px solid rgba(6, 182, 212, 0.5);
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hologram-scanline {
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #06b6d4, transparent);
+            animation: scan 3s linear infinite;
+        }
+        @keyframes scan {
+            from { top: 0; }
+            to { top: 100%; }
+        }
+        .hologram-glitch { animation: glitch 2s infinite; }
+        @keyframes glitch {
+            0%, 100% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(2px, -2px); }
+            60% { transform: translate(-2px, -2px); }
+            80% { transform: translate(2px, 2px); }
+        }
+
+        /* 10. 量子纠缠按钮 */
+        .quantum-container { display: flex; gap: 2rem; position: relative; }
+        .quantum-btn {
+            padding: 1.5rem 3rem;
+            background: linear-gradient(135deg, #f59e0b, #ef4444);
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .quantum-connection {
+            position: absolute;
+            height: 2px;
+            background: linear-gradient(90deg, #f59e0b, #ef4444);
+            top: 50%;
+            animation: quantumPulse 2s infinite;
+        }
+        @keyframes quantumPulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; box-shadow: 0 0 20px #f59e0b; }
+        }
+
+        /* 11. 液晶翻牌计数器 */
+        .flip-counter { display: flex; gap: 0.5rem; }
+        .flip-digit {
+            width: 60px;
+            height: 80px;
+            background: linear-gradient(180deg, #1f2937 0%, #111827 100%);
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+        }
+        .flip-digit-top, .flip-digit-bottom {
+            position: absolute;
+            width: 100%;
+            height: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-weight: bold;
+            color: #fff;
+            background: linear-gradient(180deg, #374151, #1f2937);
+        }
+        .flip-digit-bottom { bottom: 0; }
+        .flip-animation {
+            animation: flipDown 0.6s ease-in-out;
+        }
+        @keyframes flipDown {
+            0% { transform: rotateX(0); }
+            100% { transform: rotateX(-180deg); }
+        }
+
+        /* 12. 星空连线图 */
+        .constellation-canvas { width: 600px; height: 400px; background: rgba(0,0,0,0.5); border-radius: 20px; }
+
+        /* 13. 水墨扩散菜单 */
+        .ink-menu { width: 400px; height: 400px; position: relative; }
+        .ink-canvas { width: 100%; height: 100%; border-radius: 20px; }
+        .ink-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 1rem 2rem;
+            background: rgba(15, 23, 42, 0.8);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* 14. 时空扭曲输入框 */
+        .spacetime-input-wrapper {
+            position: relative;
+            width: 400px;
+            height: 80px;
+        }
+        .spacetime-input {
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(139, 92, 246, 0.5);
+            border-radius: 15px;
+            padding: 1.5rem;
+            font-size: 1.25rem;
+            color: white;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        .spacetime-input:focus {
+            border-color: #8b5cf6;
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+        }
+
+        /* 15. 生物发光按钮 */
+        .bio-button {
+            padding: 1.5rem 3rem;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            border: 2px solid rgba(6, 182, 212, 0.5);
+            border-radius: 50px;
+            color: #06b6d4;
+            font-size: 1.25rem;
+            font-weight: 600;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .bio-glow {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.3), transparent 70%);
+            animation: bioGlow 3s ease-in-out infinite;
+        }
+        @keyframes bioGlow {
+            0%, 100% { opacity: 0.5; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        .bio-particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #06b6d4;
+            border-radius: 50%;
+            animation: bioFloat 4s infinite ease-in-out;
+        }
+        @keyframes bioFloat {
+            0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
+            50% { opacity: 1; }
+        }
+
+        /* ========== 新增组件 16-30 ========== */
+
+        /* 16. 螺旋画廊 */
+        .spiral-gallery {
+            width: 500px;
+            height: 500px;
+            perspective: 1000px;
+            position: relative;
+        }
+        .spiral-item {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 10px;
+            transform-style: preserve-3d;
+            transition: transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* 17. 音频频谱 */
+        .audio-spectrum { width: 600px; height: 300px; background: rgba(0,0,0,0.3); border-radius: 20px; }
+
+        /* 18. 磁流体模拟 */
+        .ferrofluid-canvas { width: 400px; height: 400px; background: #000; border-radius: 20px; cursor: crosshair; }
+
+        /* 19. 光线追踪按钮 */
+        .ray-button {
+            padding: 1.5rem 3rem;
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            border: none;
+            border-radius: 15px;
+            color: white;
+            font-size: 1.25rem;
+            font-weight: 600;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .ray-beam {
+            position: absolute;
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.8), transparent);
+            animation: rayMove 2s linear infinite;
+        }
+        @keyframes rayMove {
+            from { left: -10%; }
+            to { left: 110%; }
+        }
+
+        /* 20. 万花筒 */
+        .kaleidoscope { width: 400px; height: 400px; border-radius: 50%; overflow: hidden; }
+
+        /* 21. 涟漪加载器 */
+        .ripple-loader {
+            width: 200px;
+            height: 200px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .ripple {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 3px solid #06b6d4;
+            border-radius: 50%;
+            animation: rippleExpand 2s ease-out infinite;
+        }
+        @keyframes rippleExpand {
+            0% { transform: scale(0); opacity: 1; }
+            100% { transform: scale(1); opacity: 0; }
+        }
+
+        /* 22. 霓虹灯文字 */
+        .neon-text {
+            font-size: 4rem;
+            font-weight: bold;
+            color: #fff;
+            text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #e60073, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+            animation: neonFlicker 1.5s infinite alternate;
+        }
+        @keyframes neonFlicker {
+            0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+                text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #e60073, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+            }
+            20%, 24%, 55% {
+                text-shadow: none;
+            }
+        }
+
+        /* 23. 3D立方体菜单 */
+        .cube-menu-container {
+            width: 300px;
+            height: 300px;
+            perspective: 1000px;
+        }
+        .cube-menu {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            animation: cubeRotate 20s linear infinite;
+        }
+        @keyframes cubeRotate {
+            from { transform: rotateX(0deg) rotateY(0deg); }
+            to { transform: rotateX(360deg) rotateY(360deg); }
+        }
+        .cube-face {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(102, 126, 234, 0.8);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* 24. 漩涡吸入 */
+        .vortex-canvas { width: 500px; height: 500px; background: #000; border-radius: 20px; }
+
+        /* 25. 极光背景 */
+        .aurora-container {
+            width: 600px;
+            height: 400px;
+            background: linear-gradient(to bottom, #001a33, #003d5c);
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .aurora-wave {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 157, 0.3), rgba(0, 204, 255, 0.3), transparent);
+            animation: auroraFlow 8s ease-in-out infinite;
+        }
+        @keyframes auroraFlow {
+            0%, 100% { transform: translateY(0) scaleY(1); }
+            50% { transform: translateY(-50px) scaleY(1.5); }
+        }
+
+        /* 26. 烟雾扩散 */
+        .smoke-canvas { width: 500px; height: 400px; background: #000; border-radius: 20px; }
+
+        /* 27. 像素雨 */
+        .pixel-rain-canvas { width: 600px; height: 400px; background: #1a1a2e; border-radius: 20px; }
+
+        /* 28. 弹性按钮 */
+        .elastic-button {
+            padding: 1.5rem 3rem;
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.25rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        .elastic-button:hover {
+            transform: scale(1.1);
+        }
+        .elastic-button:active {
+            animation: elasticSquash 0.4s ease-in-out;
+        }
+        @keyframes elasticSquash {
+            0% { transform: scale(1); }
+            30% { transform: scale(1.3, 0.7); }
+            50% { transform: scale(0.8, 1.2); }
+            70% { transform: scale(1.1, 0.9); }
+            100% { transform: scale(1); }
+        }
+
+        /* 29. 雷达扫描 */
+        .radar-container {
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.1), rgba(6, 182, 212, 0.05));
+            position: relative;
+            border: 2px solid rgba(6, 182, 212, 0.3);
+        }
+        .radar-sweep {
+            position: absolute;
+            width: 50%;
+            height: 2px;
+            background: linear-gradient(to right, rgba(6, 182, 212, 0), rgba(6, 182, 212, 1));
+            top: 50%;
+            left: 50%;
+            transform-origin: left center;
+            animation: radarSweep 3s linear infinite;
+        }
+        @keyframes radarSweep {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* 30. 彩虹进度条 */
+        .rainbow-progress {
+            width: 500px;
+            height: 40px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        .rainbow-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3);
+            background-size: 200% 100%;
+            animation: rainbowSlide 3s linear infinite;
+            border-radius: 20px;
+        }
+        @keyframes rainbowSlide {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- 导航栏 -->
+    <nav class="nav-fixed">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex items-center justify-between gap-4">
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent whitespace-nowrap">
+                        创意组件库
+                    </h1>
+                    <span class="nav-badge">30 组件</span>
+                </div>
+
+                <!-- 导航菜单 -->
+                <div class="flex items-center gap-2 text-sm">
+                    <!-- 第一批组件 -->
+                    <div class="nav-group">
+                        <div class="nav-trigger">
+                            <span>第一批</span>
+                            <span class="text-xs opacity-50">(1-15)</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <div class="nav-dropdown">
+                            <div class="text-xs text-gray-400 mb-2 px-1">交互特效组件</div>
+                            <a href="#liquid-button">1. 液态形态按钮</a>
+                            <a href="#neural-loader">2. 神经网络加载器</a>
+                            <a href="#gravity-card">3. 重力感应卡片</a>
+                            <a href="#particle-text">4. 粒子文字生成器</a>
+                            <a href="#dna-timeline">5. DNA螺旋时间轴</a>
+                            <a href="#sound-wave">6. 声波可视化卡片</a>
+                            <a href="#magnetic-menu">7. 磁力吸附菜单</a>
+                            <a href="#matrix-rain">8. 代码矩阵背景</a>
+                            <a href="#hologram-card">9. 全息投影卡片</a>
+                            <a href="#quantum-buttons">10. 量子纠缠按钮组</a>
+                            <a href="#flip-counter">11. 液晶翻牌计数器</a>
+                            <a href="#constellation">12. 星空连线图</a>
+                            <a href="#ink-menu">13. 水墨扩散菜单</a>
+                            <a href="#spacetime-input">14. 时空扭曲输入框</a>
+                            <a href="#bioluminescent">15. 生物发光按钮</a>
+                        </div>
+                    </div>
+
+                    <!-- 第二批组件 -->
+                    <div class="nav-group">
+                        <div class="nav-trigger">
+                            <span>第二批</span>
+                            <span class="text-xs opacity-50">(16-30)</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <div class="nav-dropdown">
+                            <div class="text-xs text-gray-400 mb-2 px-1">视觉艺术组件</div>
+                            <a href="#spiral-gallery">16. 螺旋画廊</a>
+                            <a href="#audio-spectrum">17. 音频频谱可视化</a>
+                            <a href="#ferrofluid">18. 磁流体模拟</a>
+                            <a href="#ray-button">19. 光线追踪按钮</a>
+                            <a href="#kaleidoscope">20. 万花筒效果</a>
+                            <a href="#ripple-loader">21. 涟漪加载器</a>
+                            <a href="#neon-text">22. 霓虹灯文字</a>
+                            <a href="#cube-menu">23. 3D立方体菜单</a>
+                            <a href="#vortex">24. 漩涡吸入效果</a>
+                            <a href="#aurora">25. 极光背景</a>
+                            <a href="#smoke">26. 烟雾扩散</a>
+                            <a href="#pixel-rain">27. 像素雨</a>
+                            <a href="#elastic-button">28. 弹性按钮</a>
+                            <a href="#radar">29. 雷达扫描</a>
+                            <a href="#rainbow-progress">30. 彩虹进度条</a>
+                        </div>
+                    </div>
+
+                    <!-- 快捷链接 -->
+                    <div class="nav-group hidden lg:block">
+                        <div class="nav-trigger">
+                            <span>精选推荐</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <div class="nav-dropdown">
+                            <div class="text-xs text-gray-400 mb-2 px-1">热门组件</div>
+                            <a href="#particle-text">⭐ 粒子文字生成器</a>
+                            <a href="#gravity-card">⭐ 重力感应卡片</a>
+                            <a href="#neural-loader">⭐ 神经网络加载器</a>
+                            <a href="#vortex">⭐ 漩涡吸入效果</a>
+                            <a href="#kaleidoscope">⭐ 万花筒效果</a>
+                            <a href="#aurora">⭐ 极光背景</a>
+                        </div>
+                    </div>
+
+                    <!-- Github 链接（示例） -->
+                    <a href="#" class="nav-trigger hidden md:flex" title="GitHub">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 组件展示区域 -->
+    <div class="pt-20">
+
+        <!-- 1. 液态形态按钮 -->
+        <section id="liquid-button" class="component-section bg-gradient-to-br from-gray-900 to-purple-900">
+            <h2 class="component-title">液态形态按钮</h2>
+            <div id="liquid-button-container" class="flex flex-col items-center gap-8">
+                <button class="liquid-button" id="liquidBtn">
+                    <span style="position: relative; z-index: 1;">点击体验液态效果</span>
+                </button>
+                <p class="text-gray-300 text-sm text-center max-w-md">
+                    悬停查看液态流动效果 | 点击触发粒子爆炸
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. 神经网络加载器 -->
+        <section id="neural-loader" class="component-section bg-gradient-to-br from-gray-900 to-blue-900">
+            <h2 class="component-title">神经网络加载器</h2>
+            <div id="neural-loader-container" class="flex flex-col items-center gap-8">
+                <div class="neural-loader">
+                    <canvas id="neuralCanvas" class="neural-canvas" width="400" height="400"></canvas>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">
+                    模拟神经元脉冲传递 | 数据流动可视化
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. 重力感应卡片 -->
+        <section id="gravity-card" class="component-section bg-gradient-to-br from-gray-900 to-indigo-900">
+            <h2 class="component-title">重力感应卡片</h2>
+            <div id="gravity-card-container" class="flex flex-col items-center gap-8">
+                <div class="gravity-card-wrapper">
+                    <div class="gravity-card" id="gravityCard">
+                        <div class="gravity-card-bg"></div>
+                        <div class="gravity-card-shine" id="cardShine"></div>
+                        <div class="gravity-card-content">
+                            <div>
+                                <h3 class="text-3xl font-bold mb-4 gravity-layer" data-depth="0.3">重力卡片</h3>
+                                <p class="text-gray-300 gravity-layer" data-depth="0.2">
+                                    移动鼠标感受3D重力效果
+                                </p>
+                            </div>
+                            <div class="gravity-layer" data-depth="0.4">
+                                <div class="w-16 h-16 rounded-full bg-gradient-to-br from-purple-400 to-pink-600 mx-auto" style="box-shadow: 0 10px 40px rgba(167, 139, 250, 0.5);"></div>
+                            </div>
+                            <div class="gravity-layer" data-depth="0.1">
+                                <div class="text-sm text-gray-400 text-center">
+                                    视差滚动 | 动态阴影
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">
+                    移动鼠标查看 3D 倾斜和视差效果
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. 粒子文字生成器 -->
+        <section id="particle-text" class="component-section bg-gradient-to-br from-gray-900 to-pink-900">
+            <h2 class="component-title">粒子文字生成器</h2>
+            <div id="particle-text-container" class="flex flex-col items-center gap-8">
+                <div class="particle-text-wrapper">
+                    <canvas id="particleCanvas" class="particle-canvas" width="600" height="300"></canvas>
+                </div>
+                <div class="particle-controls">
+                    <button class="particle-button" id="explodeBtn">爆炸</button>
+                    <button class="particle-button" id="reformBtn">重组</button>
+                    <button class="particle-button" id="waveBtn">波动</button>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">
+                    鼠标移动吸引粒子 | 点击触发交互
+                </p>
+            </div>
+        </section>
+
+        <!-- 5. DNA 螺旋时间轴 -->
+        <section id="dna-timeline" class="component-section bg-gradient-to-br from-gray-900 to-green-900">
+            <h2 class="component-title">DNA 螺旋时间轴</h2>
+            <div id="dna-timeline-container" class="flex flex-col items-center gap-8">
+                <div class="dna-container">
+                    <div class="dna-helix" id="dnaHelix"></div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">
+                    双螺旋结构展示事件 | 3D 旋转效果
+                </p>
+            </div>
+        </section>
+
+        <!-- 6. 声波可视化卡片 -->
+        <section id="sound-wave" class="component-section bg-gradient-to-br from-gray-900 to-cyan-900">
+            <h2 class="component-title">声波可视化卡片</h2>
+            <div id="sound-wave-container" class="flex flex-col items-center gap-8">
+                <div class="sound-card">
+                    <canvas id="soundCanvas" width="400" height="250"></canvas>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">点击触发声波扩散效果</p>
+            </div>
+        </section>
+
+        <!-- 7. 磁力吸附菜单 -->
+        <section id="magnetic-menu" class="component-section bg-gradient-to-br from-gray-900 to-violet-900">
+            <h2 class="component-title">磁力吸附菜单</h2>
+            <div id="magnetic-menu-container" class="flex flex-col items-center gap-8">
+                <div class="magnetic-menu" id="magneticMenu"></div>
+                <p class="text-gray-300 text-sm text-center max-w-md">移动鼠标体验磁力吸引效果</p>
+            </div>
+        </section>
+
+        <!-- 8. 代码矩阵背景 -->
+        <section id="matrix-rain" class="component-section bg-gradient-to-br from-gray-900 to-emerald-900">
+            <h2 class="component-title">代码矩阵背景</h2>
+            <div id="matrix-rain-container" class="flex flex-col items-center gap-8">
+                <div class="matrix-container">
+                    <canvas id="matrixCanvas" class="matrix-canvas" width="600" height="400"></canvas>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">Matrix 风格的字符雨效果</p>
+            </div>
+        </section>
+
+        <!-- 9. 全息投影卡片 -->
+        <section id="hologram-card" class="component-section bg-gradient-to-br from-gray-900 to-teal-900">
+            <h2 class="component-title">全息投影卡片</h2>
+            <div id="hologram-card-container" class="flex flex-col items-center gap-8">
+                <div class="hologram-card">
+                    <div class="hologram-scanline"></div>
+                    <div class="p-8 hologram-glitch">
+                        <h3 class="text-3xl font-bold mb-4" style="color: #06b6d4; text-shadow: 0 0 10px #06b6d4;">HOLOGRAM</h3>
+                        <p style="color: #60a5fa;">全息投影效果</p>
+                        <div class="mt-8 w-32 h-32 mx-auto border-2 border-cyan-400" style="box-shadow: 0 0 30px #06b6d4;"></div>
+                    </div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">模拟全息投影和故障艺术效果</p>
+            </div>
+        </section>
+
+        <!-- 10. 量子纠缠按钮组 -->
+        <section id="quantum-buttons" class="component-section bg-gradient-to-br from-gray-900 to-fuchsia-900">
+            <h2 class="component-title">量子纠缠按钮组</h2>
+            <div id="quantum-buttons-container" class="flex flex-col items-center gap-8">
+                <div class="quantum-container">
+                    <button class="quantum-btn" id="quantumBtn1">按钮 A</button>
+                    <div class="quantum-connection" id="quantumLine"></div>
+                    <button class="quantum-btn" id="quantumBtn2">按钮 B</button>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">点击一个按钮影响另一个</p>
+            </div>
+        </section>
+
+        <!-- 11. 液晶翻牌计数器 -->
+        <section id="flip-counter" class="component-section bg-gradient-to-br from-gray-900 to-orange-900">
+            <h2 class="component-title">液晶翻牌计数器</h2>
+            <div id="flip-counter-container" class="flex flex-col items-center gap-8">
+                <div class="flip-counter" id="flipCounter"></div>
+                <button class="particle-button" id="incrementBtn">增加计数</button>
+                <p class="text-gray-300 text-sm text-center max-w-md">机场显示屏风格的翻牌效果</p>
+            </div>
+        </section>
+
+        <!-- 12. 星空连线图 -->
+        <section id="constellation" class="component-section bg-gradient-to-br from-gray-900 to-sky-900">
+            <h2 class="component-title">星空连线图</h2>
+            <div id="constellation-container" class="flex flex-col items-center gap-8">
+                <canvas id="constellationCanvas" class="constellation-canvas" width="600" height="400"></canvas>
+                <p class="text-gray-300 text-sm text-center max-w-md">星座式交互连线效果</p>
+            </div>
+        </section>
+
+        <!-- 13. 水墨扩散菜单 -->
+        <section id="ink-menu" class="component-section bg-gradient-to-br from-gray-900 to-slate-900">
+            <h2 class="component-title">水墨扩散菜单</h2>
+            <div id="ink-menu-container" class="flex flex-col items-center gap-8">
+                <div class="ink-menu">
+                    <canvas id="inkCanvas" class="ink-canvas" width="400" height="400"></canvas>
+                    <button class="ink-button" id="inkBtn">点击扩散</button>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">中国水墨画风格的扩散效果</p>
+            </div>
+        </section>
+
+        <!-- 14. 时空扭曲输入框 -->
+        <section id="spacetime-input" class="component-section bg-gradient-to-br from-gray-900 to-rose-900">
+            <h2 class="component-title">时空扭曲输入框</h2>
+            <div id="spacetime-input-container" class="flex flex-col items-center gap-8">
+                <div class="spacetime-input-wrapper">
+                    <canvas id="spacetimeCanvas" width="400" height="80" style="position: absolute; top: 0; left: 0; pointer-events: none;"></canvas>
+                    <input type="text" class="spacetime-input" id="spacetimeInput" placeholder="输入文字感受时空扭曲..." />
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">输入时周围空间产生扭曲</p>
+            </div>
+        </section>
+
+        <!-- 15. 生物发光按钮 -->
+        <section id="bioluminescent" class="component-section bg-gradient-to-br from-gray-900 to-amber-900">
+            <h2 class="component-title">生物发光按钮</h2>
+            <div id="bioluminescent-container" class="flex flex-col items-center gap-8">
+                <button class="bio-button" id="bioBtn">
+                    <div class="bio-glow"></div>
+                    <span style="position: relative; z-index: 2;">生物发光</span>
+                </button>
+                <p class="text-gray-300 text-sm text-center max-w-md">模拟深海生物发光效果</p>
+            </div>
+        </section>
+
+        <!-- ========== 新增组件 16-30 ========== -->
+
+        <!-- 16. 螺旋画廊 -->
+        <section id="spiral-gallery" class="component-section bg-gradient-to-br from-gray-900 to-purple-900">
+            <h2 class="component-title">螺旋画廊</h2>
+            <div class="flex flex-col items-center gap-8">
+                <div class="spiral-gallery" id="spiralGallery"></div>
+                <p class="text-gray-300 text-sm text-center max-w-md">3D 螺旋展示效果</p>
+            </div>
+        </section>
+
+        <!-- 17. 音频频谱可视化 -->
+        <section id="audio-spectrum" class="component-section bg-gradient-to-br from-gray-900 to-blue-900">
+            <h2 class="component-title">音频频谱可视化</h2>
+            <div class="flex flex-col items-center gap-8">
+                <canvas id="audioCanvas" class="audio-spectrum" width="600" height="300"></canvas>
+                <p class="text-gray-300 text-sm text-center max-w-md">模拟音频波形和频谱</p>
+            </div>
+        </section>
+
+        <!-- 18. 磁流体模拟 -->
+        <section id="ferrofluid" class="component-section bg-gradient-to-br from-gray-900 to-indigo-900">
+            <h2 class="component-title">磁流体模拟</h2>
+            <div class="flex flex-col items-center gap-8">
+                <canvas id="ferrofluidCanvas" class="ferrofluid-canvas" width="400" height="400"></canvas>
+                <p class="text-gray-300 text-sm text-center max-w-md">移动鼠标产生磁流体效果</p>
+            </div>
+        </section>
+
+        <!-- 19. 光线追踪按钮 -->
+        <section id="ray-button" class="component-section bg-gradient-to-br from-gray-900 to-cyan-900">
+            <h2 class="component-title">光线追踪按钮</h2>
+            <div class="flex flex-col items-center gap-8">
+                <button class="ray-button">
+                    <div class="ray-beam" style="animation-delay: 0s;"></div>
+                    <div class="ray-beam" style="animation-delay: 0.5s;"></div>
+                    <div class="ray-beam" style="animation-delay: 1s;"></div>
+                    <span style="position: relative; z-index: 1;">光线追踪</span>
+                </button>
+                <p class="text-gray-300 text-sm text-center max-w-md">光线扫描效果</p>
+            </div>
+        </section>
+
+        <!-- 20. 万花筒效果 -->
+        <section id="kaleidoscope" class="component-section bg-gradient-to-br from-gray-900 to-pink-900">
+            <h2 class="component-title">万花筒效果</h2>
+            <div class="flex flex-col items-center gap-8">
+                <canvas id="kaleidoscopeCanvas" class="kaleidoscope" width="400" height="400"></canvas>
+                <p class="text-gray-300 text-sm text-center max-w-md">对称镜像图案</p>
+            </div>
+        </section>
+
+        <!-- 21. 涟漪加载器 -->
+        <section id="ripple-loader" class="component-section bg-gradient-to-br from-gray-900 to-teal-900">
+            <h2 class="component-title">涟漪加载器</h2>
+            <div class="flex flex-col items-center gap-8">
+                <div class="ripple-loader">
+                    <div class="ripple" style="animation-delay: 0s;"></div>
+                    <div class="ripple" style="animation-delay: 0.5s;"></div>
+                    <div class="ripple" style="animation-delay: 1s;"></div>
+                    <div style="position: relative; z-index: 1;">加载中...</div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">水波纹扩散加载动画</p>
+            </div>
+        </section>
+
+        <!-- 22. 霓虹灯文字 -->
+        <section id="neon-text" class="component-section bg-gradient-to-br from-gray-900 to-slate-900">
+            <h2 class="component-title">霓虹灯文字</h2>
+            <div class="flex flex-col items-center gap-8">
+                <div class="neon-text">NEON</div>
+                <p class="text-gray-300 text-sm text-center max-w-md">霓虹灯闪烁效果</p>
+            </div>
+        </section>
+
+        <!-- 23. 3D立方体菜单 -->
+        <section id="cube-menu" class="component-section bg-gradient-to-br from-gray-900 to-violet-900">
+            <h2 class="component-title">3D立方体菜单</h2>
+            <div class="flex flex-col items-center gap-8">
+                <div class="cube-menu-container">
+                    <div class="cube-menu" id="cubeMenu"></div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">六面立方体旋转菜单</p>
+            </div>
+        </section>
+
+        <!-- 24. 漩涡吸入效果 -->
+        <section id="vortex" class="component-section bg-gradient-to-br from-gray-900 to-fuchsia-900">
+            <h2 class="component-title">漩涡吸入效果</h2>
+            <div class="flex flex-col items-center gap-8">
+                <canvas id="vortexCanvas" class="vortex-canvas" width="500" height="500"></canvas>
+                <p class="text-gray-300 text-sm text-center max-w-md">粒子螺旋吸入中心</p>
+            </div>
+        </section>
+
+        <!-- 25. 极光背景 -->
+        <section id="aurora" class="component-section bg-gradient-to-br from-gray-900 to-sky-900">
+            <h2 class="component-title">极光背景</h2>
+            <div class="flex flex-col items-center gap-8">
+                <div class="aurora-container">
+                    <div class="aurora-wave" style="animation-delay: 0s;"></div>
+                    <div class="aurora-wave" style="animation-delay: 2s; opacity: 0.6;"></div>
+                    <div class="aurora-wave" style="animation-delay: 4s; opacity: 0.4;"></div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">北极光流动效果</p>
+            </div>
+        </section>
+
+        <!-- 26. 烟雾扩散 -->
+        <section id="smoke" class="component-section bg-gradient-to-br from-gray-900 to-gray-800">
+            <h2 class="component-title">烟雾扩散</h2>
+            <div class="flex flex-col items-center gap-8">
+                <canvas id="smokeCanvas" class="smoke-canvas" width="500" height="400"></canvas>
+                <p class="text-gray-300 text-sm text-center max-w-md">烟雾粒子模拟</p>
+            </div>
+        </section>
+
+        <!-- 27. 像素雨 -->
+        <section id="pixel-rain" class="component-section bg-gradient-to-br from-gray-900 to-indigo-900">
+            <h2 class="component-title">像素雨</h2>
+            <div class="flex flex-col items-center gap-8">
+                <canvas id="pixelRainCanvas" class="pixel-rain-canvas" width="600" height="400"></canvas>
+                <p class="text-gray-300 text-sm text-center max-w-md">彩色像素方块下落</p>
+            </div>
+        </section>
+
+        <!-- 28. 弹性按钮 -->
+        <section id="elastic-button" class="component-section bg-gradient-to-br from-gray-900 to-rose-900">
+            <h2 class="component-title">弹性按钮</h2>
+            <div class="flex flex-col items-center gap-8">
+                <button class="elastic-button">点击弹跳</button>
+                <p class="text-gray-300 text-sm text-center max-w-md">果冻般的弹性动画</p>
+            </div>
+        </section>
+
+        <!-- 29. 雷达扫描 -->
+        <section id="radar" class="component-section bg-gradient-to-br from-gray-900 to-emerald-900">
+            <h2 class="component-title">雷达扫描</h2>
+            <div class="flex flex-col items-center gap-8">
+                <div class="radar-container" id="radarContainer">
+                    <div class="radar-sweep"></div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">雷达旋转扫描动画</p>
+            </div>
+        </section>
+
+        <!-- 30. 彩虹进度条 -->
+        <section id="rainbow-progress" class="component-section bg-gradient-to-br from-gray-900 to-purple-900">
+            <h2 class="component-title">彩虹进度条</h2>
+            <div class="flex flex-col items-center gap-8">
+                <div class="rainbow-progress">
+                    <div class="rainbow-bar" id="rainbowBar" style="width: 70%;"></div>
+                </div>
+                <p class="text-gray-300 text-sm text-center max-w-md">动态彩虹色进度</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-br from-gray-900 to-black border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- 关于 -->
+                <div>
+                    <h3 class="text-xl font-bold bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent mb-4">
+                        关于项目
+                    </h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        这是一个包含30个创意交互组件的 Tailwind CSS 组件库，
+                        由<strong class="text-purple-400">第九宴 (ninth-feast)</strong>精心打造。
+                        所有组件均采用纯 CSS + JavaScript 实现，零依赖，开箱即用。
+                    </p>
+                </div>
+
+                <!-- 技术栈 -->
+                <div>
+                    <h3 class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-600 bg-clip-text text-transparent mb-4">
+                        技术栈
+                    </h3>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>✨ Tailwind CSS - 实用优先的CSS框架</li>
+                        <li>🎨 Canvas API - 图形渲染</li>
+                        <li>⚡ Vanilla JavaScript - 原生JS</li>
+                        <li>🎯 CSS Animations - CSS动画</li>
+                        <li>🔥 零依赖 - 无需任何库</li>
+                    </ul>
+                </div>
+
+                <!-- 链接 -->
+                <div>
+                    <h3 class="text-xl font-bold bg-gradient-to-r from-green-400 to-emerald-600 bg-clip-text text-transparent mb-4">
+                        快速链接
+                    </h3>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li><a href="#liquid-button" class="hover:text-purple-400 transition-colors">开始探索</a></li>
+                        <li><a href="https://ninthfeast.com" class="hover:text-purple-400 transition-colors" target="_blank" rel="noopener">第九宴官网</a></li>
+                        <li><a href="https://github.com/ninth-feast" class="hover:text-purple-400 transition-colors" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="mailto:contact@ninthfeast.com" class="hover:text-purple-400 transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 版权信息 -->
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-gray-500 text-sm">
+                        © 2024 <a href="https://ninthfeast.com" class="text-purple-400 hover:text-purple-300 transition-colors" target="_blank" rel="noopener">第九宴 (ninth-feast)</a>.
+                        All rights reserved.
+                    </p>
+                    <div class="flex gap-4 text-sm text-gray-500">
+                        <a href="https://tailwind.component.ninthfeast.com" class="hover:text-purple-400 transition-colors">组件库</a>
+                        <span>|</span>
+                        <a href="https://tailwindcss.com" class="hover:text-purple-400 transition-colors" target="_blank" rel="noopener">Tailwind CSS</a>
+                        <span>|</span>
+                        <a href="#" class="hover:text-purple-400 transition-colors">使用条款</a>
+                    </div>
+                </div>
+
+                <!-- SEO关键词 -->
+                <div class="mt-6 text-xs text-gray-600 text-center">
+                    <p>
+                        Tailwind CSS组件 | 创意交互特效 | 前端UI组件库 | Canvas动画 | 粒子效果 |
+                        液态按钮 | 神经网络可视化 | 重力感应卡片 | DNA螺旋动画 | 万花筒效果 |
+                        磁流体模拟 | 霓虹灯特效 | 3D立方体菜单 | 漩涡动画 | 极光背景 |
+                        烟雾粒子 | 像素雨特效 | 弹性动画 | 雷达扫描 | 彩虹进度条
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 回到顶部按钮 -->
+        <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-600 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 hover:scale-110 flex items-center justify-center" aria-label="回到顶部">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+            </svg>
+        </button>
+    </footer>
+
+    <script>
+        // 全局工具函数
+        const utils = {
+            // 生成随机数
+            random: (min, max) => Math.random() * (max - min) + min,
+
+            // 生成随机整数
+            randomInt: (min, max) => Math.floor(Math.random() * (max - min + 1)) + min,
+
+            // 限制数值范围
+            clamp: (value, min, max) => Math.min(Math.max(value, min), max),
+
+            // 线性插值
+            lerp: (start, end, t) => start * (1 - t) + end * t,
+
+            // 距离计算
+            distance: (x1, y1, x2, y2) => Math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)
+        };
+
+        // 平滑滚动增强
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            });
+        });
+
+        // 回到顶部按钮
+        const backToTopBtn = document.getElementById('backToTop');
+        if (backToTopBtn) {
+            // 滚动时显示/隐藏按钮
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 500) {
+                    backToTopBtn.classList.remove('opacity-0', 'invisible');
+                    backToTopBtn.classList.add('opacity-100', 'visible');
+                } else {
+                    backToTopBtn.classList.remove('opacity-100', 'visible');
+                    backToTopBtn.classList.add('opacity-0', 'invisible');
+                }
+            });
+
+            // 点击回到顶部
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // ========================================
+        // 1. 液态形态按钮
+        // ========================================
+        function initLiquidButton() {
+            const btn = document.getElementById('liquidBtn');
+            if (!btn) return;
+
+            // 创建液态气泡
+            function createBlobs() {
+                for (let i = 0; i < 3; i++) {
+                    const blob = document.createElement('div');
+                    blob.className = 'liquid-blob';
+                    const size = utils.random(20, 50);
+                    blob.style.width = size + 'px';
+                    blob.style.height = size + 'px';
+                    blob.style.left = utils.random(0, 100) + '%';
+                    blob.style.top = utils.random(0, 100) + '%';
+                    blob.style.animationDelay = utils.random(0, 2) + 's';
+                    btn.appendChild(blob);
+                }
+            }
+
+            // 鼠标移动时创建液滴
+            btn.addEventListener('mousemove', (e) => {
+                if (Math.random() > 0.7) { // 30% 概率创建液滴
+                    const rect = btn.getBoundingClientRect();
+                    const droplet = document.createElement('div');
+                    droplet.className = 'liquid-droplet';
+                    droplet.style.left = (e.clientX - rect.left) + 'px';
+                    droplet.style.top = (e.clientY - rect.top) + 'px';
+                    btn.appendChild(droplet);
+
+                    setTimeout(() => droplet.remove(), 1000);
+                }
+            });
+
+            // 点击时粒子爆炸
+            btn.addEventListener('click', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const centerX = e.clientX - rect.left;
+                const centerY = e.clientY - rect.top;
+
+                // 创建粒子爆炸效果
+                for (let i = 0; i < 30; i++) {
+                    const particle = document.createElement('div');
+                    particle.className = 'liquid-particle';
+                    particle.style.left = centerX + 'px';
+                    particle.style.top = centerY + 'px';
+
+                    const angle = (Math.PI * 2 * i) / 30;
+                    const velocity = utils.random(50, 150);
+                    const tx = Math.cos(angle) * velocity;
+                    const ty = Math.sin(angle) * velocity;
+
+                    particle.style.animation = `particleExplode 0.8s ease-out forwards`;
+                    particle.style.transform = `translate(${tx}px, ${ty}px) scale(0)`;
+
+                    btn.appendChild(particle);
+                    setTimeout(() => particle.remove(), 800);
+                }
+
+                // 按钮震动效果
+                btn.style.animation = 'none';
+                setTimeout(() => {
+                    btn.style.animation = '';
+                }, 10);
+            });
+
+            createBlobs();
+        }
+
+        // ========================================
+        // 2. 神经网络加载器
+        // ========================================
+        function initNeuralLoader() {
+            const canvas = document.getElementById('neuralCanvas');
+            if (!canvas) return;
+
+            const ctx = canvas.getContext('2d');
+            const width = canvas.width;
+            const height = canvas.height;
+
+            // 神经元节点类
+            class Neuron {
+                constructor(x, y, layer) {
+                    this.x = x;
+                    this.y = y;
+                    this.layer = layer;
+                    this.radius = 6;
+                    this.pulsePhase = Math.random() * Math.PI * 2;
+                    this.connections = [];
+                }
+
+                update(time) {
+                    this.pulsePhase = time * 0.002;
+                }
+
+                draw(ctx) {
+                    const pulse = Math.sin(this.pulsePhase) * 0.5 + 0.5;
+                    const radius = this.radius + pulse * 3;
+
+                    // 发光效果
+                    const gradient = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, radius * 3);
+                    gradient.addColorStop(0, `rgba(102, 126, 234, ${0.8 + pulse * 0.2})`);
+                    gradient.addColorStop(0.5, `rgba(118, 75, 162, ${0.4 + pulse * 0.2})`);
+                    gradient.addColorStop(1, 'rgba(102, 126, 234, 0)');
+
+                    ctx.fillStyle = gradient;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, radius * 3, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    // 核心节点
+                    ctx.fillStyle = '#667eea';
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, radius, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            // 数据脉冲类
+            class Pulse {
+                constructor(from, to) {
+                    this.from = from;
+                    this.to = to;
+                    this.progress = 0;
+                    this.speed = 0.01 + Math.random() * 0.02;
+                }
+
+                update() {
+                    this.progress += this.speed;
+                    return this.progress < 1;
+                }
+
+                draw(ctx) {
+                    const x = utils.lerp(this.from.x, this.to.x, this.progress);
+                    const y = utils.lerp(this.from.y, this.to.y, this.progress);
+
+                    // 脉冲光点
+                    const gradient = ctx.createRadialGradient(x, y, 0, x, y, 8);
+                    gradient.addColorStop(0, 'rgba(255, 255, 255, 1)');
+                    gradient.addColorStop(0.5, 'rgba(102, 126, 234, 0.8)');
+                    gradient.addColorStop(1, 'rgba(102, 126, 234, 0)');
+
+                    ctx.fillStyle = gradient;
+                    ctx.beginPath();
+                    ctx.arc(x, y, 8, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            // 创建神经网络结构
+            const layers = [5, 7, 7, 5]; // 4 层网络,每层的节点数
+            const neurons = [];
+            const pulses = [];
+
+            // 初始化神经元
+            layers.forEach((nodeCount, layerIndex) => {
+                const layerNeurons = [];
+                const x = (width / (layers.length + 1)) * (layerIndex + 1);
+                const spacing = height / (nodeCount + 1);
+
+                for (let i = 0; i < nodeCount; i++) {
+                    const y = spacing * (i + 1);
+                    const neuron = new Neuron(x, y, layerIndex);
+                    layerNeurons.push(neuron);
+                    neurons.push(neuron);
+                }
+
+                // 连接到下一层
+                if (layerIndex < layers.length - 1) {
+                    layerNeurons.forEach(neuron => {
+                        neurons.filter(n => n.layer === layerIndex + 1).forEach(nextNeuron => {
+                            neuron.connections.push(nextNeuron);
+                        });
+                    });
+                }
+            });
+
+            // 动画循环
+            let lastTime = 0;
+            function animate(time) {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+                ctx.fillRect(0, 0, width, height);
+
+                // 绘制连接线
+                neurons.forEach(neuron => {
+                    neuron.connections.forEach(target => {
+                        ctx.strokeStyle = 'rgba(102, 126, 234, 0.2)';
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(neuron.x, neuron.y);
+                        ctx.lineTo(target.x, target.y);
+                        ctx.stroke();
+                    });
+                });
+
+                // 更新和绘制神经元
+                neurons.forEach(neuron => {
+                    neuron.update(time);
+                    neuron.draw(ctx);
+                });
+
+                // 随机生成脉冲
+                if (Math.random() < 0.1) {
+                    const sourceLayer = neurons.filter(n => n.layer === 0);
+                    if (sourceLayer.length > 0) {
+                        const source = sourceLayer[utils.randomInt(0, sourceLayer.length - 1)];
+                        if (source.connections.length > 0) {
+                            const target = source.connections[utils.randomInt(0, source.connections.length - 1)];
+                            pulses.push(new Pulse(source, target));
+                        }
+                    }
+                }
+
+                // 更新和绘制脉冲
+                for (let i = pulses.length - 1; i >= 0; i--) {
+                    const pulse = pulses[i];
+                    if (!pulse.update()) {
+                        // 脉冲到达目标,继续传播
+                        if (pulse.to.connections.length > 0) {
+                            const next = pulse.to.connections[utils.randomInt(0, pulse.to.connections.length - 1)];
+                            pulses.push(new Pulse(pulse.to, next));
+                        }
+                        pulses.splice(i, 1);
+                    } else {
+                        pulse.draw(ctx);
+                    }
+                }
+
+                requestAnimationFrame(animate);
+            }
+
+            animate(0);
+        }
+
+        // ========================================
+        // 3. 重力感应卡片
+        // ========================================
+        function initGravityCard() {
+            const card = document.getElementById('gravityCard');
+            const shine = document.getElementById('cardShine');
+            if (!card || !shine) return;
+
+            const wrapper = card.closest('.gravity-card-wrapper');
+            const layers = card.querySelectorAll('.gravity-layer');
+            const bg = card.querySelector('.gravity-card-bg');
+
+            wrapper.addEventListener('mousemove', (e) => {
+                const rect = wrapper.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+
+                // 计算中心点偏移
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / centerY * -15; // 上下倾斜
+                const rotateY = (x - centerX) / centerX * 15;  // 左右倾斜
+
+                // 应用 3D 变换
+                card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.05, 1.05, 1.05)`;
+
+                // 动态阴影
+                const shadowX = rotateY * 2;
+                const shadowY = rotateX * -2;
+                card.style.boxShadow = `${shadowX}px ${shadowY}px 40px rgba(0, 0, 0, 0.5)`;
+
+                // 光泽效果跟随鼠标
+                shine.style.transform = `translate(${x - rect.width}px, ${y - rect.height}px)`;
+
+                // 视差效果 - 内部元素根据深度移动
+                layers.forEach(layer => {
+                    const depth = parseFloat(layer.getAttribute('data-depth')) || 0;
+                    const moveX = (x - centerX) * depth;
+                    const moveY = (y - centerY) * depth;
+                    layer.style.transform = `translate(${moveX}px, ${moveY}px)`;
+                });
+
+                // 背景视差
+                if (bg) {
+                    bg.style.transform = `translate(${rotateY * 2}px, ${rotateX * -2}px) scale(1.1)`;
+                }
+            });
+
+            wrapper.addEventListener('mouseleave', () => {
+                // 重置所有变换
+                card.style.transform = 'rotateX(0) rotateY(0) scale3d(1, 1, 1)';
+                card.style.boxShadow = '0 10px 40px rgba(0, 0, 0, 0.3)';
+
+                layers.forEach(layer => {
+                    layer.style.transform = 'translate(0, 0)';
+                });
+
+                if (bg) {
+                    bg.style.transform = 'translate(0, 0) scale(1)';
+                }
+            });
+        }
+
+        // ========================================
+        // 4. 粒子文字生成器
+        // ========================================
+        function initParticleText() {
+            const canvas = document.getElementById('particleCanvas');
+            if (!canvas) return;
+
+            const ctx = canvas.getContext('2d');
+            const width = canvas.width;
+            const height = canvas.height;
+
+            let mouse = { x: width / 2, y: height / 2 };
+            let particles = [];
+
+            // 粒子类
+            class Particle {
+                constructor(x, y) {
+                    this.baseX = x;
+                    this.baseY = y;
+                    this.x = x + utils.random(-50, 50);
+                    this.y = y + utils.random(-50, 50);
+                    this.vx = 0;
+                    this.vy = 0;
+                    this.size = utils.random(2, 4);
+                    this.color = `hsl(${utils.random(300, 340)}, 80%, 70%)`;
+                }
+
+                update() {
+                    // 鼠标吸引力
+                    const dx = mouse.x - this.x;
+                    const dy = mouse.y - this.y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    const force = (100 - dist) / 100;
+
+                    if (dist < 100) {
+                        this.vx += dx * force * 0.03;
+                        this.vy += dy * force * 0.03;
+                    }
+
+                    // 回归原位
+                    const baseForce = 0.05;
+                    this.vx += (this.baseX - this.x) * baseForce;
+                    this.vy += (this.baseY - this.y) * baseForce;
+
+                    // 摩擦力
+                    this.vx *= 0.9;
+                    this.vy *= 0.9;
+
+                    this.x += this.vx;
+                    this.y += this.vy;
+                }
+
+                draw() {
+                    ctx.fillStyle = this.color;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    // 发光效果
+                    ctx.shadowBlur = 10;
+                    ctx.shadowColor = this.color;
+                }
+            }
+
+            // 从文字创建粒子
+            function createTextParticles(text) {
+                particles = [];
+
+                // 绘制文字到画布
+                ctx.fillStyle = 'white';
+                ctx.font = 'bold 80px Arial';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(text, width / 2, height / 2);
+
+                // 采样像素
+                const imageData = ctx.getImageData(0, 0, width, height);
+                const data = imageData.data;
+
+                // 清空画布
+                ctx.clearRect(0, 0, width, height);
+
+                // 根据像素创建粒子
+                const gap = 6; // 采样间隔
+                for (let y = 0; y < height; y += gap) {
+                    for (let x = 0; x < width; x += gap) {
+                        const index = (y * width + x) * 4;
+                        const alpha = data[index + 3];
+
+                        if (alpha > 128) {
+                            particles.push(new Particle(x, y));
+                        }
+                    }
+                }
+            }
+
+            // 爆炸效果
+            function explode() {
+                particles.forEach(p => {
+                    const angle = Math.random() * Math.PI * 2;
+                    const force = utils.random(5, 15);
+                    p.vx = Math.cos(angle) * force;
+                    p.vy = Math.sin(angle) * force;
+                });
+            }
+
+            // 波动效果
+            function wave() {
+                particles.forEach((p, i) => {
+                    const delay = i * 0.01;
+                    setTimeout(() => {
+                        p.vy = -10;
+                    }, delay);
+                });
+            }
+
+            // 重组
+            function reform() {
+                particles.forEach(p => {
+                    p.vx = 0;
+                    p.vy = 0;
+                });
+            }
+
+            // 动画循环
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+                ctx.fillRect(0, 0, width, height);
+
+                particles.forEach(p => {
+                    p.update();
+                    p.draw();
+                });
+
+                ctx.shadowBlur = 0;
+
+                requestAnimationFrame(animate);
+            }
+
+            // 鼠标移动
+            canvas.addEventListener('mousemove', (e) => {
+                const rect = canvas.getBoundingClientRect();
+                mouse.x = e.clientX - rect.left;
+                mouse.y = e.clientY - rect.top;
+            });
+
+            // 按钮事件
+            document.getElementById('explodeBtn')?.addEventListener('click', explode);
+            document.getElementById('reformBtn')?.addEventListener('click', reform);
+            document.getElementById('waveBtn')?.addEventListener('click', wave);
+
+            // 初始化
+            createTextParticles('CREATIVE');
+            animate();
+        }
+
+        // ========================================
+        // 5. DNA 螺旋时间轴
+        // ========================================
+        function initDNATimeline() {
+            const helix = document.getElementById('dnaHelix');
+            if (!helix) return;
+
+            const events = [
+                '项目启动',
+                '需求分析',
+                '设计阶段',
+                '开发Sprint 1',
+                '开发Sprint 2',
+                '测试阶段',
+                '发布上线',
+                '运维监控'
+            ];
+
+            const pairs = 12;
+            const height = 500;
+
+            for (let i = 0; i < pairs; i++) {
+                const pair = document.createElement('div');
+                pair.className = 'dna-pair';
+
+                const angle = (i / pairs) * 360;
+                const y = (i / pairs) * height;
+                const z = Math.sin((i / pairs) * Math.PI * 2) * 150;
+                const x = Math.cos((i / pairs) * Math.PI * 2) * 150;
+
+                pair.style.top = y + 'px';
+                pair.style.transform = `translateZ(0px) rotateZ(${angle}deg)`;
+
+                // 左节点
+                const leftNode = document.createElement('div');
+                leftNode.className = 'dna-node left';
+                leftNode.style.transform = `translateX(${x}px) translateZ(${z}px)`;
+
+                // 右节点
+                const rightNode = document.createElement('div');
+                rightNode.className = 'dna-node right';
+                rightNode.style.transform = `translateX(${-x}px) translateZ(${-z}px)`;
+
+                // 连接线
+                const connector = document.createElement('div');
+                connector.className = 'dna-connector';
+
+                // 事件标签
+                if (events[i]) {
+                    const label = document.createElement('div');
+                    label.className = 'dna-label';
+                    label.textContent = events[i];
+                    pair.appendChild(label);
+                }
+
+                pair.appendChild(leftNode);
+                pair.appendChild(rightNode);
+                pair.appendChild(connector);
+                helix.appendChild(pair);
+            }
+
+            // 鼠标悬停暂停旋转
+            helix.addEventListener('mouseenter', () => {
+                helix.style.animationPlayState = 'paused';
+            });
+
+            helix.addEventListener('mouseleave', () => {
+                helix.style.animationPlayState = 'running';
+            });
+        }
+
+        // ========================================
+        // 6-15. 剩余组件批量初始化
+        // ========================================
+
+        // 6. 声波可视化卡片
+        function initSoundWave() {
+            const canvas = document.getElementById('soundCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            const waves = [];
+
+            canvas.addEventListener('click', (e) => {
+                const rect = canvas.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                waves.push({ x, y, radius: 0, alpha: 1 });
+            });
+
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                for (let i = waves.length - 1; i >= 0; i--) {
+                    const wave = waves[i];
+                    wave.radius += 3;
+                    wave.alpha -= 0.01;
+
+                    if (wave.alpha <= 0) {
+                        waves.splice(i, 1);
+                        continue;
+                    }
+
+                    for (let j = 0; j < 3; j++) {
+                        ctx.strokeStyle = `rgba(6, 182, 212, ${wave.alpha / (j + 1)})`;
+                        ctx.lineWidth = 2;
+                        ctx.beginPath();
+                        ctx.arc(wave.x, wave.y, wave.radius + j * 15, 0, Math.PI * 2);
+                        ctx.stroke();
+                    }
+                }
+
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 7. 磁力吸附菜单
+        function initMagneticMenu() {
+            const menu = document.getElementById('magneticMenu');
+            if (!menu) return;
+
+            const items = ['首页', '产品', '服务', '关于', '联系'];
+            items.forEach((text, i) => {
+                const item = document.createElement('div');
+                item.className = 'magnetic-item';
+                item.textContent = text;
+                item.style.left = (i * 100) + 'px';
+                item.style.top = '50%';
+                item.style.transform = 'translateY(-50%)';
+                menu.appendChild(item);
+            });
+
+            menu.addEventListener('mousemove', (e) => {
+                const rect = menu.getBoundingClientRect();
+                const mouseX = e.clientX - rect.left;
+                const mouseY = e.clientY - rect.top;
+
+                menu.querySelectorAll('.magnetic-item').forEach(item => {
+                    const itemRect = item.getBoundingClientRect();
+                    const itemX = itemRect.left - rect.left + itemRect.width / 2;
+                    const itemY = itemRect.top - rect.top + itemRect.height / 2;
+
+                    const dx = mouseX - itemX;
+                    const dy = mouseY - itemY;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 100) {
+                        const force = (100 - dist) / 100;
+                        item.style.transform = `translateY(-50%) translate(${dx * force * 0.5}px, ${dy * force * 0.5}px) scale(${1 + force * 0.2})`;
+                    } else {
+                        item.style.transform = 'translateY(-50%)';
+                    }
+                });
+            });
+        }
+
+        // 8. 代码矩阵背景
+        function initMatrixRain() {
+            const canvas = document.getElementById('matrixCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*()';
+            const fontSize = 16;
+            const columns = canvas.width / fontSize;
+            const drops = Array(Math.floor(columns)).fill(1);
+
+            function draw() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                ctx.fillStyle = '#0f0';
+                ctx.font = fontSize + 'px monospace';
+
+                for (let i = 0; i < drops.length; i++) {
+                    const text = chars[Math.floor(Math.random() * chars.length)];
+                    ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                    if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                        drops[i] = 0;
+                    }
+                    drops[i]++;
+                }
+            }
+
+            setInterval(draw, 50);
+        }
+
+        // 10. 量子纠缠按钮
+        function initQuantumButtons() {
+            const btn1 = document.getElementById('quantumBtn1');
+            const btn2 = document.getElementById('quantumBtn2');
+            const line = document.getElementById('quantumLine');
+            if (!btn1 || !btn2 || !line) return;
+
+            const updateConnection = () => {
+                const rect1 = btn1.getBoundingClientRect();
+                const rect2 = btn2.getBoundingClientRect();
+                const parent = btn1.parentElement.getBoundingClientRect();
+
+                const x1 = rect1.right - parent.left;
+                const x2 = rect2.left - parent.left;
+
+                line.style.left = x1 + 'px';
+                line.style.width = (x2 - x1) + 'px';
+            };
+
+            btn1.addEventListener('click', () => {
+                btn2.style.transform = 'scale(1.2) rotate(5deg)';
+                setTimeout(() => btn2.style.transform = '', 300);
+            });
+
+            btn2.addEventListener('click', () => {
+                btn1.style.transform = 'scale(1.2) rotate(-5deg)';
+                setTimeout(() => btn1.style.transform = '', 300);
+            });
+
+            updateConnection();
+            window.addEventListener('resize', updateConnection);
+        }
+
+        // 11. 液晶翻牌计数器
+        function initFlipCounter() {
+            const counter = document.getElementById('flipCounter');
+            const btn = document.getElementById('incrementBtn');
+            if (!counter || !btn) return;
+
+            let count = 0;
+
+            function createDigit(value) {
+                const digit = document.createElement('div');
+                digit.className = 'flip-digit';
+                digit.innerHTML = `
+                    <div class="flip-digit-top">${value}</div>
+                    <div class="flip-digit-bottom">${value}</div>
+                `;
+                return digit;
+            }
+
+            function updateCounter(value) {
+                const str = value.toString().padStart(4, '0');
+                counter.innerHTML = '';
+                for (let char of str) {
+                    counter.appendChild(createDigit(char));
+                }
+            }
+
+            btn.addEventListener('click', () => {
+                count++;
+                updateCounter(count);
+            });
+
+            updateCounter(count);
+        }
+
+        // 12. 星空连线图
+        function initConstellation() {
+            const canvas = document.getElementById('constellationCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            class Star {
+                constructor() {
+                    this.x = Math.random() * canvas.width;
+                    this.y = Math.random() * canvas.height;
+                    this.vx = (Math.random() - 0.5) * 0.5;
+                    this.vy = (Math.random() - 0.5) * 0.5;
+                    this.radius = Math.random() * 2 + 1;
+                }
+
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+
+                    if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
+                    if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+                }
+
+                draw() {
+                    ctx.fillStyle = '#fff';
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            const stars = Array(50).fill().map(() => new Star());
+
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                stars.forEach(star => {
+                    star.update();
+                    star.draw();
+
+                    stars.forEach(other => {
+                        const dx = star.x - other.x;
+                        const dy = star.y - other.y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+
+                        if (dist < 100) {
+                            ctx.strokeStyle = `rgba(255, 255, 255, ${1 - dist / 100})`;
+                            ctx.lineWidth = 0.5;
+                            ctx.beginPath();
+                            ctx.moveTo(star.x, star.y);
+                            ctx.lineTo(other.x, other.y);
+                            ctx.stroke();
+                        }
+                    });
+                });
+
+                requestAnimationFrame(animate);
+            }
+
+            animate();
+        }
+
+        // 13. 水墨扩散菜单
+        function initInkMenu() {
+            const canvas = document.getElementById('inkCanvas');
+            const btn = document.getElementById('inkBtn');
+            if (!canvas || !btn) return;
+
+            const ctx = canvas.getContext('2d');
+            const inkDrops = [];
+
+            btn.addEventListener('click', () => {
+                inkDrops.push({
+                    x: canvas.width / 2,
+                    y: canvas.height / 2,
+                    radius: 0,
+                    maxRadius: 200,
+                    alpha: 1
+                });
+            });
+
+            function animate() {
+                ctx.fillStyle = 'rgba(245, 245, 245, 0.1)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                for (let i = inkDrops.length - 1; i >= 0; i--) {
+                    const drop = inkDrops[i];
+                    drop.radius += 2;
+                    drop.alpha -= 0.005;
+
+                    if (drop.alpha <= 0) {
+                        inkDrops.splice(i, 1);
+                        continue;
+                    }
+
+                    const gradient = ctx.createRadialGradient(drop.x, drop.y, 0, drop.x, drop.y, drop.radius);
+                    gradient.addColorStop(0, `rgba(30, 30, 30, ${drop.alpha * 0.5})`);
+                    gradient.addColorStop(0.5, `rgba(50, 50, 50, ${drop.alpha * 0.3})`);
+                    gradient.addColorStop(1, `rgba(80, 80, 80, 0)`);
+
+                    ctx.fillStyle = gradient;
+                    ctx.beginPath();
+                    ctx.arc(drop.x, drop.y, drop.radius, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                requestAnimationFrame(animate);
+            }
+
+            animate();
+        }
+
+        // 14. 时空扭曲输入框
+        function initSpacetimeInput() {
+            const input = document.getElementById('spacetimeInput');
+            const canvas = document.getElementById('spacetimeCanvas');
+            if (!input || !canvas) return;
+
+            const ctx = canvas.getContext('2d');
+            const particles = [];
+
+            input.addEventListener('input', () => {
+                for (let i = 0; i < 3; i++) {
+                    particles.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        vx: (Math.random() - 0.5) * 2,
+                        vy: (Math.random() - 0.5) * 2,
+                        alpha: 1,
+                        size: Math.random() * 3 + 1
+                    });
+                }
+            });
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+                for (let i = particles.length - 1; i >= 0; i--) {
+                    const p = particles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.alpha -= 0.02;
+
+                    if (p.alpha <= 0) {
+                        particles.splice(i, 1);
+                        continue;
+                    }
+
+                    ctx.fillStyle = `rgba(139, 92, 246, ${p.alpha})`;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                requestAnimationFrame(animate);
+            }
+
+            animate();
+        }
+
+        // 15. 生物发光按钮
+        function initBioButton() {
+            const btn = document.getElementById('bioBtn');
+            if (!btn) return;
+
+            for (let i = 0; i < 15; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'bio-particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 4 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                btn.appendChild(particle);
+            }
+        }
+
+        // ========================================
+        // 16-30. 新增组件初始化
+        // ========================================
+
+        // 16. 螺旋画廊
+        function initSpiralGallery() {
+            const gallery = document.getElementById('spiralGallery');
+            if (!gallery) return;
+
+            const itemCount = 20;
+            const radius = 150;
+
+            for (let i = 0; i < itemCount; i++) {
+                const item = document.createElement('div');
+                item.className = 'spiral-item';
+                item.textContent = i + 1;
+
+                const angle = (i / itemCount) * Math.PI * 4;
+                const r = radius * (i / itemCount);
+                const x = Math.cos(angle) * r + 250;
+                const y = Math.sin(angle) * r + 250;
+                const z = i * 20;
+
+                item.style.left = x + 'px';
+                item.style.top = y + 'px';
+                item.style.transform = `translateZ(${z}px) rotateY(${angle * 50}deg)`;
+
+                gallery.appendChild(item);
+            }
+        }
+
+        // 17. 音频频谱
+        function initAudioSpectrum() {
+            const canvas = document.getElementById('audioCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            const bars = 64;
+            const barWidth = canvas.width / bars;
+            let heights = Array(bars).fill(0).map(() => Math.random());
+
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                for (let i = 0; i < bars; i++) {
+                    heights[i] += (Math.random() - 0.5) * 0.1;
+                    heights[i] = Math.max(0.1, Math.min(1, heights[i]));
+
+                    const height = heights[i] * canvas.height;
+                    const hue = (i / bars) * 360;
+
+                    const gradient = ctx.createLinearGradient(0, canvas.height, 0, canvas.height - height);
+                    gradient.addColorStop(0, `hsl(${hue}, 100%, 50%)`);
+                    gradient.addColorStop(1, `hsl(${hue}, 100%, 70%)`);
+
+                    ctx.fillStyle = gradient;
+                    ctx.fillRect(i * barWidth, canvas.height - height, barWidth - 2, height);
+                }
+
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 18. 磁流体模拟
+        function initFerrofluid() {
+            const canvas = document.getElementById('ferrofluidCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            const particles = [];
+            const particleCount = 200;
+            let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+
+            for (let i = 0; i < particleCount; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    vx: 0,
+                    vy: 0
+                });
+            }
+
+            canvas.addEventListener('mousemove', (e) => {
+                const rect = canvas.getBoundingClientRect();
+                mouse.x = e.clientX - rect.left;
+                mouse.y = e.clientY - rect.top;
+            });
+
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                particles.forEach(p => {
+                    const dx = mouse.x - p.x;
+                    const dy = mouse.y - p.y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 150) {
+                        const force = (150 - dist) / 150;
+                        p.vx += dx * force * 0.01;
+                        p.vy += dy * force * 0.01;
+                    }
+
+                    p.vx *= 0.95;
+                    p.vy *= 0.95;
+
+                    p.x += p.vx;
+                    p.y += p.vy;
+
+                    // 边界检查
+                    if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                    if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+
+                    ctx.fillStyle = '#fff';
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+                    ctx.fill();
+                });
+
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 20. 万花筒
+        function initKaleidoscope() {
+            const canvas = document.getElementById('kaleidoscopeCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            let angle = 0;
+
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                const centerX = canvas.width / 2;
+                const centerY = canvas.height / 2;
+
+                for (let i = 0; i < 6; i++) {
+                    ctx.save();
+                    ctx.translate(centerX, centerY);
+                    ctx.rotate((angle + i * Math.PI / 3));
+
+                    const gradient = ctx.createRadialGradient(0, 0, 0, 0, 0, 150);
+                    gradient.addColorStop(0, `hsl(${angle * 50 + i * 60}, 100%, 50%)`);
+                    gradient.addColorStop(1, 'transparent');
+
+                    ctx.fillStyle = gradient;
+                    ctx.fillRect(-100, 0, 200, 100);
+
+                    ctx.restore();
+                }
+
+                angle += 0.01;
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 23. 3D立方体菜单
+        function initCubeMenu() {
+            const cube = document.getElementById('cubeMenu');
+            if (!cube) return;
+
+            const faces = ['前', '后', '左', '右', '上', '下'];
+            const transforms = [
+                'rotateY(0deg) translateZ(150px)',
+                'rotateY(180deg) translateZ(150px)',
+                'rotateY(-90deg) translateZ(150px)',
+                'rotateY(90deg) translateZ(150px)',
+                'rotateX(90deg) translateZ(150px)',
+                'rotateX(-90deg) translateZ(150px)'
+            ];
+
+            faces.forEach((text, i) => {
+                const face = document.createElement('div');
+                face.className = 'cube-face';
+                face.textContent = text;
+                face.style.transform = transforms[i];
+                cube.appendChild(face);
+            });
+        }
+
+        // 24. 漩涡吸入
+        function initVortex() {
+            const canvas = document.getElementById('vortexCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            const particles = [];
+
+            class VortexParticle {
+                constructor() {
+                    this.reset();
+                }
+
+                reset() {
+                    this.angle = Math.random() * Math.PI * 2;
+                    this.radius = canvas.width / 2;
+                    this.speed = Math.random() * 2 + 1;
+                    this.hue = Math.random() * 360;
+                }
+
+                update() {
+                    this.angle += 0.02;
+                    this.radius -= this.speed;
+
+                    if (this.radius < 0) {
+                        this.reset();
+                    }
+                }
+
+                draw() {
+                    const x = canvas.width / 2 + Math.cos(this.angle) * this.radius;
+                    const y = canvas.height / 2 + Math.sin(this.angle) * this.radius;
+
+                    ctx.fillStyle = `hsl(${this.hue}, 100%, 50%)`;
+                    ctx.beginPath();
+                    ctx.arc(x, y, 3, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            for (let i = 0; i < 100; i++) {
+                particles.push(new VortexParticle());
+            }
+
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                particles.forEach(p => {
+                    p.update();
+                    p.draw();
+                });
+
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 26. 烟雾扩散
+        function initSmoke() {
+            const canvas = document.getElementById('smokeCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            const particles = [];
+
+            class SmokeParticle {
+                constructor() {
+                    this.x = canvas.width / 2;
+                    this.y = canvas.height;
+                    this.vx = (Math.random() - 0.5) * 2;
+                    this.vy = -Math.random() * 2 - 1;
+                    this.life = 1;
+                    this.size = Math.random() * 30 + 10;
+                }
+
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    this.vy += 0.02;
+                    this.life -= 0.005;
+                    this.size += 0.5;
+                }
+
+                draw() {
+                    ctx.fillStyle = `rgba(200, 200, 200, ${this.life * 0.3})`;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            function animate() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                if (Math.random() < 0.3) {
+                    particles.push(new SmokeParticle());
+                }
+
+                for (let i = particles.length - 1; i >= 0; i--) {
+                    particles[i].update();
+                    particles[i].draw();
+
+                    if (particles[i].life <= 0) {
+                        particles.splice(i, 1);
+                    }
+                }
+
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 27. 像素雨
+        function initPixelRain() {
+            const canvas = document.getElementById('pixelRainCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            const pixelSize = 20;
+            const columns = canvas.width / pixelSize;
+            const pixels = [];
+
+            class Pixel {
+                constructor() {
+                    this.x = Math.floor(Math.random() * columns) * pixelSize;
+                    this.y = -pixelSize;
+                    this.speed = Math.random() * 3 + 2;
+                    this.hue = Math.random() * 360;
+                }
+
+                update() {
+                    this.y += this.speed;
+                }
+
+                draw() {
+                    ctx.fillStyle = `hsl(${this.hue}, 100%, 50%)`;
+                    ctx.fillRect(this.x, this.y, pixelSize - 2, pixelSize - 2);
+                }
+            }
+
+            function animate() {
+                ctx.fillStyle = 'rgba(26, 26, 46, 0.1)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                if (Math.random() < 0.3) {
+                    pixels.push(new Pixel());
+                }
+
+                for (let i = pixels.length - 1; i >= 0; i--) {
+                    pixels[i].update();
+                    pixels[i].draw();
+
+                    if (pixels[i].y > canvas.height) {
+                        pixels.splice(i, 1);
+                    }
+                }
+
+                requestAnimationFrame(animate);
+            }
+            animate();
+        }
+
+        // 29. 雷达扫描 - 添加目标点
+        function initRadar() {
+            const radar = document.getElementById('radarContainer');
+            if (!radar) return;
+
+            for (let i = 0; i < 8; i++) {
+                const dot = document.createElement('div');
+                dot.style.position = 'absolute';
+                dot.style.width = '8px';
+                dot.style.height = '8px';
+                dot.style.background = '#06b6d4';
+                dot.style.borderRadius = '50%';
+                dot.style.boxShadow = '0 0 10px #06b6d4';
+
+                const angle = Math.random() * Math.PI * 2;
+                const distance = Math.random() * 180 + 20;
+                const x = 200 + Math.cos(angle) * distance;
+                const y = 200 + Math.sin(angle) * distance;
+
+                dot.style.left = x + 'px';
+                dot.style.top = y + 'px';
+
+                radar.appendChild(dot);
+            }
+        }
+
+        // 页面加载完成后初始化所有组件
+        document.addEventListener('DOMContentLoaded', () => {
+            // 初始化前15个组件
+            initLiquidButton();
+            initNeuralLoader();
+            initGravityCard();
+            initParticleText();
+            initDNATimeline();
+            initSoundWave();
+            initMagneticMenu();
+            initMatrixRain();
+            initQuantumButtons();
+            initFlipCounter();
+            initConstellation();
+            initInkMenu();
+            initSpacetimeInput();
+            initBioButton();
+
+            // 初始化新增16-30组件
+            initSpiralGallery();
+            initAudioSpectrum();
+            initFerrofluid();
+            initKaleidoscope();
+            initCubeMenu();
+            initVortex();
+            initSmoke();
+            initPixelRain();
+            initRadar();
+        });
+    </script>
+</body>
+</html>
