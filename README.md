@@ -61,10 +61,10 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/ninth-feast/tailwind-components.git
+git clone https://github.com/di-ba-yan/tailwind-component-list.git
 
 # 进入目录
-cd tailwind-components
+cd tailwind-component-list
 
 # 使用任何HTTP服务器运行
 # 方式1: Python
@@ -120,8 +120,8 @@ Copyright (c) 2024 第九宴 (ninth-feast)
 **第九宴 (ninth-feast)**
 
 - 🌐 官网: https://ninthfeast.com
-- 📧 邮箱: contact@ninthfeast.com
-- 💼 GitHub: https://github.com/ninth-feast
+- 📧 邮箱: lhqs.gu@gmail.com
+- 💼 GitHub: https://github.com/di-ba-yan/tailwind-component-list
 
 ## 🙏 致谢
 
